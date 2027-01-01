@@ -1,0 +1,7 @@
+streamlit==1.51.0
+requests
+PyPDF2
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
